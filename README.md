@@ -23,8 +23,8 @@ npm run build
 npm run preview   # serve the built bundle locally
 ```
 
-**Live version:** _add your deployed URL here (e.g. Vercel/Netlify) before submitting._
-The fastest path: push this repo to GitHub, then import it at [vercel.com/new](https://vercel.com/new) — no config needed, Vite is auto-detected.
+**Live version:**  trader-risk-dasboard-n30aq2uw5-monaligupta15s-projects.vercel.app
+
 
 ---
 
